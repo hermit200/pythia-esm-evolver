@@ -40,7 +40,7 @@ Before you install or run this pipeline, please make sure:
 
   ```
   docker pull biochunan/esmfold-image:nonroot-devel
-  docker --version && nvidia-smi   # ensure Docker & GPU work
+  docker --version && nvidia-smi   # ensure Docker and GPU work
   ```
 
 - Open `./docker_esm` and confirm:
