@@ -12,7 +12,7 @@ This project connects **ESMFold** and **Pythia** into a greedy “virtual evolut
 - **Batch execution**: Run multiple iterations (`rounds`) across multiple proteins, with GPU selection support.
 - **Extensible**:
   - `evolve.py` performs greedy one-step mutation + folding + evaluation.
-  - `batch_EVO.py` orchestrates batch runs over many input pairs.
+  - `batch_evo.py` orchestrates batch runs over many input pairs.
   - You can extend them to run in parallel or change the mutation strategy.
 - **Checkpointing**: Resume from a specific round with `--start`.
 
@@ -90,7 +90,7 @@ Before you install or run this pipeline, please make sure:
 3. **Run batch evolution**
 
    ```
-   python batch_EVO.py \
+   python batch_evo.py \
        -r ./raw \
        -i ./fasta \
        -p ./pdb \
@@ -118,7 +118,7 @@ Before you install or run this pipeline, please make sure:
 
 ```
 project/
-├── batch_EVO.py          # batch orchestrator
+├── batch_evo.py          # batch orchestrator
 ├── evolve.py             # per-sequence evolution driver
 ├── pythia_mutate.py      # selects best applicable mutation
 ├── docker_esm            # wrapper for ESMFold (Docker)
